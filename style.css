@@ -1,0 +1,140 @@
+body {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: "Roboto", sans-serif;
+  color: #333333;
+}
+
+p {
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 40px;
+  font-style: semi-bold;
+}
+
+.text, .select-title {
+  margin-bottom: 16px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  font-style: regular;
+}
+
+.button {
+  margin-bottom: 16px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  font-style: regular;
+  color: #999999;
+  width: 100%;
+  padding: 8px 12px;
+  background: #ffffff;
+  border: 1px solid #EBEBEB;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.active {
+  border: 1px solid #999999;
+}
+
+.button-active-text {
+  color: #333333;
+}
+
+main {
+  max-width: 1920px;
+  max-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container {
+  max-width: 704px;
+}
+
+.custom-select, .select-alert {
+  position: relative;
+  max-width: 392px;
+  max-height: 48px;
+}
+
+.icon-arrow {
+  cursor: pointer;
+  position: absolute;
+  right: 14px;
+  top: 25%;
+  width: 20px;
+  height: 20px;
+}
+
+.icon-arrow.rotated {
+  transform: rotate(180deg);
+}
+
+.select-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border-radius: 5px;
+  list-style: none;
+  border: 1px solid #EBEBEB;
+  background: #ffffff;
+  z-index: 10;
+  max-height: 180px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #c1c1c1 #f1f1f1;
+}
+.select-dropdown li {
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.select-dropdown li:hover {
+  background: #EBEBEB;
+}
+.hidden {
+  display: none;
+}
+.icon {
+  width: 24px;
+  height: 24px;
+}
+
+/* Scroll */
+
+.select-dropdown::-webkit-scrollbar {
+  width: 4px;
+}
+.select-dropdown::-webkit-scrollbar-track {
+  background: #EBEBEB;
+  border-radius: 4px;
+}
+.select-dropdown::-webkit-scrollbar-thumb {
+  background: #EBEBEB;
+  border-radius: 4px;
+}
+.select-dropdown::-webkit-scrollbar-thumb:hover {
+  background: #EBEBEB;
+}
+
+/* Adaptives */
+
+
